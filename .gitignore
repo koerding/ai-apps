@@ -1,0 +1,7 @@
+.env
+.vercel
+__pycache__/
+*.pyc
+penn-ai-policy/score_cache.json
+files/
+.DS_Store

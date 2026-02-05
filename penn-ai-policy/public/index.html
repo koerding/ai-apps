@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Penn AI Policy Digest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-glow one"></div>
+    <div class="bg-glow two"></div>
+    <div class="bg-grid"></div>
+
+    <header class="hero">
+      <div class="hero-top">
+        <img
+          class="penn-logo"
+          src="penn-logo.png"
+          alt="University of Pennsylvania logo"
+        />
+        <div class="hero-meta">AI & Policy • Daily Federal Register Pulse</div>
+      </div>
+      <h1>Penn AI Policy Digest</h1>
+      <p>
+        A live, classroom‑ready stream of U.S. federal AI policy activity pulled
+        directly from the Federal Register API.
+      </p>
+
+      <form id="searchForm" class="search">
+        <label>
+          <span>Search terms</span>
+          <input id="query" type="text" value="artificial intelligence" />
+        </label>
+        <label>
+          <span>Lookback window</span>
+          <select id="days">
+            <option value="7">Past 7 days</option>
+            <option value="30" selected>Past 30 days</option>
+            <option value="90">Past 90 days</option>
+            <option value="180">Past 180 days</option>
+          </select>
+        </label>
+        <label>
+          <span>Results</span>
+          <select id="perPage">
+            <option value="10">10</option>
+            <option value="20" selected>20</option>
+            <option value="30">30</option>
+            <option value="50">50</option>
+          </select>
+        </label>
+        <button type="submit">Update Digest</button>
+      </form>
+
+      <div class="hero-foot">
+        <div class="status" id="status">Loading…</div>
+        <div class="stamp" id="timestamp">—</div>
+      </div>
+    </header>
+
+    <main>
+      <section class="summary">
+        <div class="summary-card">
+          <div class="summary-label">Results</div>
+          <div class="summary-value" id="count">—</div>
+        </div>
+        <div class="summary-card">
+          <div class="summary-label">Window</div>
+          <div class="summary-value" id="window">—</div>
+        </div>
+        <div class="summary-card">
+          <div class="summary-label">Source</div>
+          <div class="summary-value">Federal Register API</div>
+        </div>
+      </section>
+
+      <section id="results" class="results"></section>
+    </main>
+
+    <footer>
+      Built for Penn AI & Policy • Data from FederalRegister.gov •
+      Ideology scores are model-generated and subjective
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

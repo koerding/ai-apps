@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Doom by AI</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Karla:wght@300;400;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="fog"></div>
+    <div class="grid"></div>
+
+    <main>
+      <header>
+        <p class="eyebrow">Speculative fiction generator</p>
+        <h1>Doom by AI</h1>
+        <p class="subhead">
+          Feed three keywords. Receive a haunting narrative of how AI,
+          entwined with those ideas, leads to humanity's downfall.
+        </p>
+      </header>
+
+      <section class="panel">
+        <form id="storyForm">
+          <div class="fields">
+            <label>
+              Keyword 1
+              <input name="kw1" placeholder="e.g. healthcare" required />
+            </label>
+            <label>
+              Keyword 2
+              <input name="kw2" placeholder="e.g. surveillance" required />
+            </label>
+            <label>
+              Keyword 3
+              <input name="kw3" placeholder="e.g. supply chains" required />
+            </label>
+          </div>
+          <button type="submit">Summon the story</button>
+        </form>
+        <div id="status" class="status">Waiting for your keywords…</div>
+      </section>
+
+      <section class="story">
+        <h2>The Story</h2>
+        <div id="output" class="output">
+          Your story will appear here.
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      Generated with OpenAI • For classroom use and creative exploration
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
